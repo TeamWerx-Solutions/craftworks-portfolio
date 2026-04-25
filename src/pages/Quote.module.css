@@ -1,0 +1,186 @@
+.page { padding: 3.5rem 0 5rem; }
+
+.header { max-width: 560px; margin-bottom: 2.5rem; }
+
+.eye {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--rust);
+  margin-bottom: 0.4rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 48px;
+  letter-spacing: 0.03em;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.sub {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+/* Form */
+.form {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.field { display: flex; flex-direction: column; gap: 6px; }
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.optional { color: var(--text-faint); font-weight: 400; }
+
+.input,
+.textarea {
+  padding: 0.6rem 0.875rem;
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  font-size: 14px;
+  color: var(--text);
+  transition: border-color 0.15s, box-shadow 0.15s;
+  outline: none;
+  width: 100%;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--rust);
+  box-shadow: 0 0 0 3px rgba(184,92,42,0.12);
+}
+
+.inputErr {
+  border-color: #E24B4A !important;
+}
+
+.textarea { resize: vertical; }
+
+.err {
+  font-size: 12px;
+  color: #E24B4A;
+}
+
+/* Dropzone */
+.dropzone {
+  border: 1.5px dashed var(--border-hover);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  background: var(--bg);
+  text-align: center;
+}
+.dropzone:hover { border-color: var(--rust); background: rgba(184,92,42,0.03); }
+
+.dropIcon { font-size: 24px; }
+.dropText  { font-size: 14px; font-weight: 500; color: var(--text); }
+.dropSub   { font-size: 12px; color: var(--text-faint); }
+
+/* File list */
+.fileList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 0.5rem;
+}
+
+.fileItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.5rem 0.875rem;
+  background: var(--bg-muted);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+}
+
+.fileName { flex: 1; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fileSize  { color: var(--text-faint); flex-shrink: 0; }
+
+.fileRemove {
+  background: none;
+  border: none;
+  color: var(--text-faint);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.fileRemove:hover { color: #E24B4A; background: rgba(226,75,74,0.08); }
+
+/* Submit */
+.submit {
+  padding: 0.8rem 1.75rem;
+  background: var(--rust);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.15s;
+}
+.submit:hover { background: var(--rust-dark); }
+
+/* Success */
+.successWrap {
+  display: flex;
+  justify-content: center;
+  padding: 5rem 1.5rem;
+}
+
+.success {
+  text-align: center;
+  max-width: 400px;
+}
+
+.successIcon {
+  width: 60px;
+  height: 60px;
+  background: var(--rust);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.successTitle {
+  font-family: var(--font-display);
+  font-size: 40px;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.75rem;
+}
+
+.successSub {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
