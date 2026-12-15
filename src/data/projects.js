@@ -8,7 +8,7 @@ export const projects = [
   {
     id: 'cutting-board',
     title: 'Custom Cutting Boards',
-    subtitle: 'Handcrafted cutting boards, with lazer-engraving',
+    subtitle: 'Handcrafted hardwoodcutting boards, with lazer-engraving',
     category: 'Custom Build',
     color: 'linear-gradient(135deg, #6B4C3B 0%, #A0735A 100%)',
     image: '/assets/custom-cutting_boards-home/cutting-board-c_and_c-hero.jpeg',
@@ -27,20 +27,20 @@ export const projects = [
   {
     id: 'basement-suite',
     title: 'Basement Framing, Suspended Ceiling & LVP Flooring',
-    subtitle: 'Full framing, layout & rough-in for a legal suite',
+    subtitle: 'Full framing, ceiling and flooring installation.',
     category: 'Framing',
     color: 'linear-gradient(135deg, #A0795A 0%, #C8A07A 100%)',
     image: '/assets/basement-k_and_k-barrhaven/BasementReno__Kevin_and_Kerry.jpeg',
     year: '2025',
     tags: ['Framing', 'Basement', 'Renovation'],
-    description: `Converted an open basement into a legal secondary suite. 
-    Designed the layout with the homeowner, framed all partition walls, 
+    description: `Converted a "blank slate basement" into rec room, bedroom, bathroom, and some closet/ storage space. 
+    The dsesign was provided by the homeowner. I installed subfloor, framed all partition walls, 
     built the egress window well, and coordinated rough-in openings for plumbing and electrical.`,
     highlights: [
+      'Floating subfloor installation',
       'Full partition wall framing',
-      'Egress window installation',
-      'Soundproofing between floors',
-      'Permit-ready construction',
+      'Suspended ceiling grid installation',
+      'Luxury Vinyl Plank flooring installation',
     ],
     images: [],
   },  
@@ -80,7 +80,6 @@ export const projects = [
       '/assets/deck-w_and_d_cumberland/deck-w_d_railling02.jpg',      
       '/assets/deck-w_and_d_cumberland/deck-w_d_finish01.jpg',
       '/assets/deck-w_and_d_cumberland/deck-w_d_finish02.jpg',
-      '/assets/deck-w_and_d_cumberland/deck-w_d_finish03.jpg',
       '/assets/deck-w_and_d_cumberland/deck-w_d_finish04.jpg',
       '/assets/deck-w_and_d_cumberland/deck-w_d_finish05.jpg',
       '/assets/deck-w_and_d_cumberland/deck-w_d_finish06.jpg',      

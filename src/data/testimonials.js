@@ -15,10 +15,10 @@ export const testimonials = [
   },
   {
     id: 2,
-    name: 'Mike D.',
-    location: 'Nepean, ON',
-    project: 'Basement Suite',
-    quote: `Craig framed our entire basement suite and the work was meticulous. He flagged two issues with our existing structure that other contractors had missed entirely. Honest, precise, and easy to work with. Would hire again without hesitation.`,
+    name: 'Kevin and Kerry C.',
+    location: 'Barrhaven, ON',
+    project: 'Basement Renovation',
+    quote: `After moving to a bungalow we wanted to build a new bedroom, bathroom and recreation room in the unfinished basement. We hired Craig to complete the framing, suspended ceiling, and flooring.  We were so pleased with Craig's work! All done with care and great attention to detail. Excellent workmanship and a pleasure to work with — we highly recommend him!`,
     rating: 5,
   },
   {

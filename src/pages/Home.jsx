@@ -20,7 +20,7 @@ export default function Home() {
               Built <em>Right</em>.<br />Built to Last.
             </h1>
             <p className={`${styles.sub} fade-up delay-2`}>
-              From custom desks and kitchen cabinets to basement suites and full renovations —
+              From custom decks, full renovations, vinyl flooring, and cabinets —
               every project gets my full attention and a craftsman's standard.
             </p>
             <div className={`${styles.heroCtas} fade-up delay-3`}>
